@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Unreal Engine generated/intermediate
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Plugins generated
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Other
+.idea/
+*.tmp
